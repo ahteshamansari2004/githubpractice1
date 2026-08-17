@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security Report - SecureOps Lab</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">SecureOps Lab</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="security-report.html">Security Report</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1>Security Review Notes</h1>
+    <table>
+      <thead><tr><th>Area</th><th>Finding</th><th>Risk</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr><td>GitHub</td><td>No real secrets should be committed.</td><td>High</td><td>Use .gitignore and GitHub Secrets.</td></tr>
+        <tr><td>Deployment</td><td>Main should be production only.</td><td>Medium/High</td><td>Use feature branches and PR review.</td></tr>
+        <tr><td>Cloud</td><td>Cloud credentials should not be stored in code.</td><td>Critical</td><td>Use IAM roles or secret manager.</td></tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>Training project only.</footer>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - SecureOps Lab</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">SecureOps Lab</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="security-report.html">Security Report</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1>Contact Form</h1>
+    <p>This is a frontend-only demo form. No data is actually submitted.</p>
+    <form class="contact-form" onsubmit="handleDemoSubmit(event)">
+      <label>Name</label>
+      <input type="text" id="name" placeholder="Your name">
+      <label>Email</label>
+      <input type="email" id="email" placeholder="you@example.com">
+      <label>Message</label>
+      <textarea id="message" placeholder="Write a message"></textarea>
+      <button type="submit">Send Demo Message</button>
+    </form>
+    <p id="form-result" class="form-result"></p>
+  </main>
+
+  <footer>Training project only.</footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

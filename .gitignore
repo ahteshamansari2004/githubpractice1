@@ -1,0 +1,12 @@
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.sql
+*.bak
+*.zip
+node_modules/
+vendor/
+storage/logs/*.log
+.DS_Store
